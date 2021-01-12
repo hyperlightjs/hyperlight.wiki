@@ -1,4 +1,6 @@
 - [[Home]]
 - [[Get Started]]
   - [About Hyperlight](./Get-Started#about-hyperlight)
+  - [Project setup](./Get-Started#project-setup)
+  - [CLI](./Get-Started#CLI)
 - [[Documentation]]
