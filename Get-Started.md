@@ -7,6 +7,7 @@ It is targeted to build exclusively to ESM and is written in TypeScript. It supp
 The framework supports styling with CSS imports, as well as pre-processors which can be accomplished using [Esbuild plugins](https://esbuild.github.io/plugins/#finding-plugins) (example: [Stylus plugin](https://github.com/ym-project/esbuild-stylus-loader))
 
 ## Project setup
+
 ### Automated installation using `create-hyperlight-app`
 
 > This is still work in progress, checkout [#4](../../issues/4) for progress status
@@ -58,7 +59,7 @@ Start the development server with live reload and no caching / static generation
 
 Build the current directory, or a given `[directory]` if specified, making it ready for production via `hyperlight serve`.
 
-At this point the `src/` is not needed anymore so if you want to exclude it from a docker image, for example, you can do it. Remember tho to inclue the directory `.cache/` as the built files are outputted there.
+The build result will be located in `.cache` folder.
 
 ### `hyperlight serve --host [host] --port [port] --directory [directory] --disable-cache`
 
@@ -66,4 +67,4 @@ Starts the production-ready web server (built with [tinyhttp](https://github.com
 - __--host__: Same as [development](#development)
 - __--port__: Same as [development](#development)
 - __--directory__: Same as [development](#development)
-- __--disable-cache__: Disable the browser headers responsible for browser cachine. This is useful if you already have a reverse proxy and don't want to interfere with its headers
+- __--disable-cache__: Disable the browser headers responsible for browser cachine. This is useful when reverse proxy already sets it's own cache headers
