@@ -1,10 +1,10 @@
 ## About hyperlight
 
-Hyperlight is a lightweight framework based on hyperapp and tinyhttp. 
+Hyperlight is a lightweight framework based on [Hyperapp]() and [Tinyhttp](https://github.com/talentlessguy/tinyhttp). 
 
-It is targeted to build exclusively to ESM and is written in typescript. It supports JSX syntax and regular hyperscript, as well as typescript and regular javascript. 
+It is targeted to build exclusively to ESM and is written in TypeScript. It supports JSX syntax and regular HyperScript, as well as typescript and regular JavaScript. 
 
-You can import CSS files for styling but you can also use a pre-processor through esbuild plugins like [this one](https://github.com/ym-project/esbuild-stylus-loader)
+The framework supports styling with CSS imports, as well as pre-processors which can be accomplished using [Esbuild plugins](https://esbuild.github.io/plugins/#finding-plugins) (example: [Stylus plugin](https://github.com/ym-project/esbuild-stylus-loader))
 
 ## Project setup
 ### Automated installation using `create-hyperlight-app`
@@ -15,7 +15,7 @@ You can import CSS files for styling but you can also use a pre-processor throug
 
 For basic framework functioning you'll need the `hyperlight` and the `hyperapp` package:
 
-```
+```sh
 NPM:
 $ npm install hyperlight hyperapp
 
@@ -25,8 +25,6 @@ $ yarn add hyperlight hyperapp
 PNPM:
 $ pnpm install hyperlight hyperapp
 ```
-
-_(from now on I'm gonna show only the npm example)_
 
 #### JSX
 
