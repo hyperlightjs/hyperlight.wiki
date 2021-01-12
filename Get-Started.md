@@ -41,9 +41,9 @@ There are a few commands that you need to remember (or can just write down in th
 #### `hyperlight dev --host [host] --port [port] --directory [directory]`
 
 Start the development server with live reload and no caching / static generation, the arguments are:
-- __--host__: this is the IP or FQDN where the http server will try to listen.
-- __--port__: this is the port where the server will try to listen (remember that non-sudo users can't listen on ports below `1024`)
-- __--directory__: the process will chdir (change the current working directory) to it if this option is specified
+- __--host__: IP or FQDN the http server will listen on.
+- __--port__: Port the server will listen on (remember that non-sudo users can't listen on ports below `1024`)
+- __--directory__: the process will chdir (change the project directory) to it if this option is specified
 
 ### Production
 #### `hyperlight build [directory]`
