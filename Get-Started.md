@@ -50,7 +50,7 @@ Start the development server with live reload and no caching / static generation
 
 Build the current directory, or a given `[directory]` if specified, making it ready for production via `hyperlight serve`.
 
-At this point the `src/` is not needed anymore, so if you want to exclude it from a docker image, for example, you can do it. Remember tho to inclue the directory `.cache/` as the built files are outputted there.
+At this point the `src/` is not needed anymore so if you want to exclude it from a docker image, for example, you can do it. Remember tho to inclue the directory `.cache/` as the built files are outputted there.
 
 ### `hyperlight serve --host [host] --port [port] --directory [directory] --disable-cache`
 
