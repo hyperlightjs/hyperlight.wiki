@@ -1,5 +1,3 @@
-# Hyperlight
-
 Hyperlight is a next-gen [Hyperapp](https://github.com/jorgebucaran/hyperapp) framework. It is completely written in typescript and cjs free, inspired by [Next.js](https://nextjs.org/)
 
 Get started by reading the [[Get Started]] guide, or read the full documentation in the [[Documentation]] section
