@@ -1,1 +1,1 @@
-`(c) Pietro T. <kapakapa197@gmail.com>`
+> © Pietro T. <kapakapa197@gmail.com>
