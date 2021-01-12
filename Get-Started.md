@@ -68,3 +68,11 @@ Starts the production-ready web server (built with [tinyhttp](https://github.com
 - __--port__: Same as [development](#development)
 - __--directory__: Same as [development](#development)
 - __--disable-cache__: Disable the browser headers responsible for browser cachine. This is useful when reverse proxy already sets it's own cache headers
+
+### `hyperlight export --directory [directory] --output [directory]]`
+
+Export the project into a ready-to-serve directory. Currently doesn't support slugs, check [#24](../../issues/24) for status, the arguments are:
+
+- __--directory__: Same as [development](#development)
+- __--output__: Output directory, default is `dist/`
+
