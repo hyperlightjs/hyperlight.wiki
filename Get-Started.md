@@ -6,7 +6,12 @@ It is targeted to build exclusively to ESM and is written in typescript. It supp
 
 You can import CSS files for styling but you can also use a pre-processor through esbuild plugins like [this one](https://github.com/ym-project/esbuild-stylus-loader)
 
-## Manual Installation
+## Project setup
+### Automated installation using `create-hyperlight-app`
+
+> This is still work in progress, checkout [#4](../../issues/4) for progress status
+
+### Manual Installation
 
 For basic framework functioning you'll need the `hyperlight` and the `hyperapp` package:
 
@@ -23,12 +28,28 @@ $ pnpm install hyperlight hyperapp
 
 _(from now on I'm gonna show only the npm example)_
 
-### JSX
+#### JSX
 
 If you want to write code with the JSX syntax you'll also have to install the `@hyperlight/jsx` package:
 ```
 npm install @hyperlight/jsx
 ```
 
-## Automated setup using `create-hyperlight-app`
+## CLI
 
+There are a few commands that you need to remember (or can just write down in the package.json):
+
+### Development
+#### `hyperlight dev --host [host] --port [port] --directory [directory]`
+
+Start the development server with live reload and no caching / static generation, the arguments are:
+- __host__: this is the IP or FQDN where the http server will try to listen.
+- __port__: this is the port where the server will try to listen (remember that non-sudo users can't listen on ports below `1024`)
+- __directory__: the process will chdir (change the current working directory) to it if this option is specified
+
+### Production
+#### `hyperlight build [directory]`
+
+Build the current directory, or a given `[directory]` if specified, making it ready for production via `hyperlight serve`.
+
+At this point the `src/` is not needed anymore, so if you want to exclude it from a docker image, for example, you can do it. Remember tho to inclue the directory `.cache/` as the built files are outputted there.
