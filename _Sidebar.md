@@ -1,1 +1,3 @@
-# Home
+# [[Home]]
+## [[Get started]]
+## [[Documentation]]
