@@ -1,3 +1,4 @@
-*[[Home]]
+- [[Home]]
 - [[Get Started]]
+  - [About Hyperlight](../Get-Started#about-hyperlight)
 - [[Documentation]]
