@@ -16,21 +16,29 @@ The framework supports styling with CSS imports, as well as pre-processors which
 For basic framework functioning you'll need the `hyperlight` and the `hyperapp` package:
 
 ```sh
-NPM:
-$ npm install hyperlight hyperapp
+#npm
+$ npm i hyperlight hyperapp
 
-YARN:
+# yarn
 $ yarn add hyperlight hyperapp
 
-PNPM:
-$ pnpm install hyperlight hyperapp
+# pnpm
+$ pnpm i hyperlight hyperapp
 ```
 
 #### JSX
 
-If you want to write code with the JSX syntax you'll also have to install the `@hyperlight/jsx` package:
+To enable JSX support install the `@hyperlight/jsx` package:
 ```
 npm install @hyperlight/jsx
+```
+
+And import `jsx` function on top of page file:
+
+```jsx
+import { jsx } from '@hyperlight/jsx'
+
+export default () => <h1>Hello World</h1>
 ```
 
 ## CLI
@@ -42,8 +50,8 @@ There are a few commands that you need to remember (or can just write down in th
 
 Start the development server with live reload and no caching / static generation, the arguments are:
 - __--host__: IP or FQDN the http server will listen on.
-- __--port__: Port the server will listen on (remember that non-sudo users can't listen on ports below `1024`)
-- __--directory__: the process will chdir (change the project directory) to it if this option is specified
+- __--port__: HTTP server port
+- __--directory__: project directory
 
 ### Production
 #### `hyperlight build [directory]`
