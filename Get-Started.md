@@ -43,9 +43,9 @@ There are a few commands that you need to remember (or can just write down in th
 #### `hyperlight dev --host [host] --port [port] --directory [directory]`
 
 Start the development server with live reload and no caching / static generation, the arguments are:
-- __host__: this is the IP or FQDN where the http server will try to listen.
-- __port__: this is the port where the server will try to listen (remember that non-sudo users can't listen on ports below `1024`)
-- __directory__: the process will chdir (change the current working directory) to it if this option is specified
+- __--host__: this is the IP or FQDN where the http server will try to listen.
+- __--port__: this is the port where the server will try to listen (remember that non-sudo users can't listen on ports below `1024`)
+- __--directory__: the process will chdir (change the current working directory) to it if this option is specified
 
 ### Production
 #### `hyperlight build [directory]`
@@ -53,3 +53,11 @@ Start the development server with live reload and no caching / static generation
 Build the current directory, or a given `[directory]` if specified, making it ready for production via `hyperlight serve`.
 
 At this point the `src/` is not needed anymore, so if you want to exclude it from a docker image, for example, you can do it. Remember tho to inclue the directory `.cache/` as the built files are outputted there.
+
+### `hyperlight serve --host [host] --port [port] --directory [directory] --disable-cache`
+
+Starts the production-ready web server (built with [tinyhttp](https://github.com/talentlessguy/tinyhttp/)), the arguments are:
+- __--host__: Same as [development](#development)
+- __--port__: Same as [development](#development)
+- __--directory__: Same as [development](#development)
+- __--disable-cache__: Disable the browser headers responsible for browser cachine. This is useful if you already have a reverse proxy and don't want to interfere with its headers
