@@ -76,3 +76,14 @@ Export the project into a ready-to-serve directory. Currently doesn't support sl
 - __--directory__: Same as [development](#development)
 - __--output__: Output directory, default is `dist/`
 
+## Creating pages
+
+`pages/` is the directory that must contain all the files that have to be bundled. 
+
+Each file must default export either JSX or hyperscript like this:
+
+```tsx
+import { jsx } from '@hyperlight/jsx'
+
+export default (state: any) => <h1>Hello World</h1>
+```
