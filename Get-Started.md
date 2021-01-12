@@ -1,4 +1,4 @@
-## About hyperlight
+## About Hyperlight
 
 Hyperlight is a lightweight framework based on [Hyperapp]() and [tinyhttp](https://github.com/talentlessguy/tinyhttp). 
 
