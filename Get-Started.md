@@ -78,21 +78,27 @@ Export the project into a ready-to-serve directory. Currently doesn't support sl
 
 ## Creating pages
 
-`pages/` is the directory that must contain all the files that have to be bundled. 
-
-Each file must default export either JSX or hyperscript like this:
+In Hyperlight, "page" stands for exported Hyperapp view. Each page has a special filename and a route attached to it.
 
 ```tsx
+// pages/index.tsx
 import { jsx } from '@hyperlight/jsx'
 
-export default (state: any) => <h1>Hello World: {state.name}</h1>
-
-export const getInitialState = () => ({
-  name: "Pietro"
-})
+export default () => <h1>Hello World</h1>
 ```
 
-As you can see the `getInitialState` function returns an object which represents the state that will be used by the app and the server-side renderer.
+### Dynamic routes
+
+You can set URL parameters to pages that can be accessed from [`getServerSideState`](#getserversidestate).
+
+```tsx
+// pages/index.tsx
+import { jsx } from '@hyperlight/jsx'
+
+export default (params: Record<string, any[]>) => <h1>Hello World: ${params.name}</h1>
+
+export const getServerSideState = ({ params }) => params
+```
 
 ## Data fetching
 
@@ -120,10 +126,10 @@ Runs once in production and each time the page is requested during development.
 
 More about `getInitialState` [here](insertlink) (not yet written)
 
-### `getInitialState`
+### `getServerSideState`
 
 ```tsx
-export const getInitialState = (ctx: Context) => ({
+export const getServerSideState = (ctx: Context) => ({
   state: {
     state1: "Hello World"
   }
