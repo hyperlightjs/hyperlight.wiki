@@ -92,28 +92,28 @@ export default () => <h1>Hello World</h1>
 You can set URL parameters to pages that can be accessed from [`getServerSideState`](#getserversidestate).
 
 ```tsx
-// pages/index.tsx
+// pages/[id].tsx
 import { jsx } from '@hyperlight/jsx'
 
-export default (params: Record<string, any[]>) => <h1>Hello World: ${params.name}</h1>
+export default (params: { id: any }) => <h1>Hello World: ${params.id}</h1>
 
 export const getServerSideState = ({ params }) => params
 ```
 
 ## Data fetching
 
-There are two ways to fetch data server-side:
-- `getInitialState`
-- `getServerSideState`
+There are two ways to fetch initial data in Hyperlight:
+- **`getInitialState`** - set initial state to client (similar to `app({ init: { ... } })` 
+- **`getServerSideState`** - append additional state with access to server context
 
 ### `getInitialState`
 
 ```tsx
 export const getInitialState = () => ({
-  state1: "state text",
+  state1: 'state text',
   state2: {
-    key1: "Hello",
-    key2: "World",
+    key1: 'Hello',
+    key2: 'World'
   }
 })
 ```
@@ -129,9 +129,11 @@ More about `getInitialState` [here](insertlink) (not yet written)
 ### `getServerSideState`
 
 ```tsx
-export const getServerSideState = (ctx: Context) => ({
+export const getServerSideState = ({ params, req }: Context) => ({
   state: {
-    state1: "Hello World"
+    state1: "Hello World",
+    id: params.id,
+    httpVersion: req.httpVersion
   }
 })
 ```
