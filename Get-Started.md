@@ -59,7 +59,7 @@ Start the development server with live reload and no caching / static generation
 
 Build the current directory, or a given `[directory]` if specified, making it ready for production via `hyperlight serve`.
 
-The build result will be located in `.cache` folder.
+The build result will be located in the `.cache` folder.
 
 ### `hyperlight serve --host [host] --port [port] --directory [directory] --disable-cache`
 
@@ -67,7 +67,7 @@ Starts the production-ready web server (built with [tinyhttp](https://github.com
 - __--host__: Same as [development](#development)
 - __--port__: Same as [development](#development)
 - __--directory__: Same as [development](#development)
-- __--disable-cache__: Disable the browser headers responsible for browser cachine. This is useful when reverse proxy already sets it's own cache headers
+- __--disable-cache__: Disable the browser headers responsible for browser caching. This is useful when reverse proxy already sets it's own cache headers
 
 ### `hyperlight export --directory [directory] --output [directory]]`
 
@@ -85,9 +85,13 @@ Each file must default export either JSX or hyperscript like this:
 ```tsx
 import { jsx } from '@hyperlight/jsx'
 
-export default (state: any) => <h1>Hello World</h1>
+export default (state: any) => <h1>Hello World: {state.name}</h1>
+
+export const getInitialState = () => ({
+  name: "Pietro"
+})
 ```
 
-The available names that you can export from a page are:
-- `getInitialState = () => State`: Defines the initial state of the app, runs once so it is not suitable for dynamic content. Returns an object representing the state
-- `getServerSideState = (ctx: Context) => ServerSideState`: Runs server-side each request. Returns ServerSideState.
+As you can see the `getInitialState` function returns an object which represents the state that will be used by the app and the server-side renderer.
+
+## Data fetching
