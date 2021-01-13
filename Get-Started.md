@@ -102,17 +102,37 @@ There are two ways to fetch data server-side:
 
 ### `getInitialState`
 
+```tsx
+export const getInitialState = () => ({
+  state1: "state text",
+  state2: {
+    key1: "Hello",
+    key2: "World",
+  }
+})
+```
+
 __getInitialState__ is an exported function that must return an object representing the initial state of the page. 
 
 It does not get called with any parameters. 
 
-It gets runt once in production and each time the page is requested during development. It must return an object containing the initial state of the page.
+Runs once in production and each time the page is requested during development.
 
 More about `getInitialState` [here](insertlink) (not yet written)
 
-### `getInitialState
+### `getInitialState`
+
+```tsx
+export const getInitialState = (ctx: Context) => ({
+  state: {
+    state1: "Hello World"
+  }
+})
+```
 
 __getServerSideState__ is another exported function that must return a [ServerSideState](insertlink) (not yet written)
+
+It get called with a [Context](insertlink) (not yet written) parameter, an object that contains a [Request](https://tinyhttp.v1rtl.site/docs#request) and a [Response](https://tinyhttp.v1rtl.site/docs#response)
 
 It gets runt every time the page is requested, both in production and development.
 
