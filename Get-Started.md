@@ -87,3 +87,7 @@ import { jsx } from '@hyperlight/jsx'
 
 export default (state: any) => <h1>Hello World</h1>
 ```
+
+The available names that you can export from a page are:
+- `getInitialState = () => State`: Defines the initial state of the app, runs once so it is not suitable for dynamic content. Returns an object representing the state
+- `getServerSideState = (ctx: Context) => ServerSideState`: Runs server-side each request. Returns ServerSideState.
