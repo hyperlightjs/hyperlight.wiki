@@ -31,7 +31,7 @@ $ pnpm i hyperlight hyperapp
 
 To enable JSX support install the `@hyperlight/jsx` package:
 ```
-npm install @hyperlight/jsx
+$ npm install @hyperlight/jsx
 ```
 
 And import `jsx` function on top of page file:
