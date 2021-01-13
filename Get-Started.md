@@ -17,7 +17,7 @@ The framework supports styling with CSS imports, as well as pre-processors which
 For basic framework functioning you'll need the `hyperlight` and the `hyperapp` package:
 
 ```sh
-#npm
+# npm
 $ npm i hyperlight hyperapp
 
 # yarn
