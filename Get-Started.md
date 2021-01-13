@@ -95,3 +95,11 @@ export const getInitialState = () => ({
 As you can see the `getInitialState` function returns an object which represents the state that will be used by the app and the server-side renderer.
 
 ## Data fetching
+
+There are two ways to fetch data server-side:
+- `getInitialState`
+- `getServerSideState`
+
+### `getInitialState`
+
+getInitialState does not get called with any parameters. It gets run once in production and each time the page is requested during development. It must return an object containing the initial state of the page.
