@@ -102,8 +102,18 @@ There are two ways to fetch data server-side:
 
 ### `getInitialState`
 
-__getInitialState__ is a function that returns an object representing the initial state of the page. 
+__getInitialState__ is an exported function that must return an object representing the initial state of the page. 
 
 It does not get called with any parameters. 
 
-It gets run once in production and each time the page is requested during development. It must return an object containing the initial state of the page.
+It gets runt once in production and each time the page is requested during development. It must return an object containing the initial state of the page.
+
+More about `getInitialState` [here](insertlink) (not yet written)
+
+### `getInitialState
+
+__getServerSideState__ is another exported function that must return a [ServerSideState](insertlink) (not yet written)
+
+It gets runt every time the page is requested, both in production and development.
+
+More about `getServerSideState` [here](insertlink) (not yet written)
