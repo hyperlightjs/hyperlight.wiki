@@ -3,4 +3,5 @@
   - [About Hyperlight](./Get-Started#about-hyperlight)
   - [Project setup](./Get-Started#project-setup)
   - [CLI](./Get-Started#CLI)
+  - [Crating pages](./Get-Started#Creating-pages)
 - [[Documentation]]
