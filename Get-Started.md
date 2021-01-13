@@ -67,7 +67,7 @@ Starts the production-ready web server (built with [tinyhttp](https://github.com
 - __--host__: Same as [development](#development)
 - __--port__: Same as [development](#development)
 - __--directory__: Same as [development](#development)
-- __--disable-cache__: Disable the browser headers responsible for browser caching. This is useful when reverse proxy already sets it's own cache headers
+- __--disable-cache__: Disable cache headers. This is useful when reverse proxy already sets it's own cache headers
 
 ### `hyperlight export --directory [directory] --output [directory]]`
 
@@ -119,8 +119,6 @@ export const getInitialState = () => ({
 ```
 
 __getInitialState__ is an exported function that must return an object representing the initial state of the page. 
-
-It does not get called with any parameters. 
 
 Runs once in production and each time the page is requested during development.
 
