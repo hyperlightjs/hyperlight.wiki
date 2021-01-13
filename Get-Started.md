@@ -102,4 +102,8 @@ There are two ways to fetch data server-side:
 
 ### `getInitialState`
 
-getInitialState does not get called with any parameters. It gets run once in production and each time the page is requested during development. It must return an object containing the initial state of the page.
+__getInitialState__ is a function that returns an object representing the initial state of the page. 
+
+It does not get called with any parameters. 
+
+It gets run once in production and each time the page is requested during development. It must return an object containing the initial state of the page.
